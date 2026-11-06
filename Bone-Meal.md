@@ -1,6 +1,6 @@
 # Bone Meal
 
-Wheat and the other usual crops grow one use at a time, as they always have. The plants below grow one step per use. A miss spends nothing. Holding use grows about one step every 4 ticks. Creative spends nothing.
+These plants grow one step per use. A miss spends nothing. Holding use grows about one step every 4 ticks. Creative spends nothing.
 
 | Plant | One use |
 | --- | --- |
