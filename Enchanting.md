@@ -1,47 +1,37 @@
 # Enchanting
 
-Level I books are crafted. Higher levels still come from the anvil, by combining two books of the same enchantment, or from loot that was never turned into a flat level I roll. The enchanting table still works. It offers the usual non-treasure pool. It does **not** look at enchantments already on the item, so a second visit can still add an enchantment the anvil would refuse. The anvil and `/enchant` do check.
+Level I books are crafted. See [Enchant Recipes](Enchant-Recipes). Higher levels come from combining books, or from loot. The enchanting table still offers non-treasure enchantments. A second visit can add an enchantment the anvil would refuse. The anvil checks.
 
-Enchanted books are consumed when you apply them, the same as vanilla. Anvil prior-work penalty is left alone through 4. At 5 or higher, the next time that item is in your inventory, either hand, the cursor, or a worn armor slot, the penalty is set back to 4. Items sitting in a chest keep their penalty until you pick them up. A single combine that already costs 40 levels can still be Too Expensive.
+Enchanted books are used up when applied. Anvil prior-work penalty stops at 4. A combine that already costs 40 levels still fails.
 
-## What can share an item
+## Compatibility
 
-| Group | Rule |
+| These combine | These do not |
 | --- | --- |
-| Sharpness, Density, and Breach | These three refuse each other. |
-| Smite, Bane of Arthropods, and Impaling | These combine with each other, and with Sharpness, Density, or Breach. |
-| Sharpness, Smite, Bane of Arthropods, and Impaling | These four still combine with each other. |
-| Protection, Fire Protection, Blast Protection, Projectile Protection, and Thorns | These combine. Damage reduction still caps at the vanilla protection factor of 20 (80%). |
-| Infinity and Mending | These combine on a bow. Mending is treasure, so the enchanting table will not offer it. Use an anvil. |
-| Multishot and Piercing | These combine. |
-| Fortune and Silk Touch | These stay exclusive. |
-| Riptide, Loyalty, and Channeling | These stay exclusive. |
-| Frost Walker and Depth Strider on boots | These stay exclusive. |
+| Sharpness, Smite, Bane of Arthropods, and Impaling with each other | Sharpness, Density, and Breach with each other |
+| Smite, Bane of Arthropods, and Impaling with Density or Breach | Fortune and Silk Touch |
+| Protection, Fire Protection, Blast Protection, Projectile Protection, and Thorns | Riptide, Loyalty, and Channeling |
+| Infinity and Mending on a bow | Frost Walker and Depth Strider on boots |
+| Multishot and Piercing | |
+| Unbreaking and Mending with Density | |
 
-Unbreaking and Mending are not in the Sharpness / Density / Breach refusal, so both can sit on a Density mace.
+Protection still caps at 80% damage reduction.
 
-## Where an enchantment can go
+## Items
 
-| Enchantment | Items |
+| Enchantment | Goes on |
 | --- | --- |
-| Sharpness | Swords, spears, axes, maces, and tridents. The enchanting table can offer it on all of those. |
-| Breach | The same set: swords, spears, axes, maces, and tridents. |
-| Density | Maces only. |
-| Smite and Bane of Arthropods | Their vanilla items: swords and spears first, and also axes and maces. Not tridents. |
-| Impaling | Tridents only. |
-| Looting | Swords and spears, as in vanilla. Not tridents. |
-| Power and Infinity | Bows only. Not crossbows. |
-
-Pickaxes, shovels, and hoes do not take Sharpness or Breach.
+| Sharpness, Breach | Swords, spears, axes, maces, tridents |
+| Density | Maces |
+| Smite, Bane of Arthropods | Swords, spears, axes, maces |
+| Impaling | Tridents |
+| Looting | Swords and spears |
+| Power, Infinity | Bows |
 
 ## Mending
 
-Mending still repairs from experience, at the vanilla rate. It also repairs while the item is **equipped**: each such item has a 1% chance per tick to regain 1 durability, about once every 5 seconds on average. Equipped means main hand, off hand, armor, or a body slot, on any living holder, including mobs and armor stands. Items in your inventory, a chest, an item frame, or on the ground do not tick.
-
-The anvil cost of Mending is 4.
+Mending repairs from experience. An equipped piece also regains about 1 durability every 5 seconds. Inventory, chests, and dropped items do not.
 
 ## Unbreakable
 
-`dandelion:unbreakable` is a custom enchantment for anything with durability. While it is on an equipped item, damage to that item is removed. It has no crafting recipe. A warden drops the book half the time, next to the sculk catalyst. See [Loot](Loot).
-
-There is a separate thrown-eye behavior for the Eye of Ender. See [Crafting](Crafting).
+Unbreakable stops durability loss on any durable item. It has no recipe. Wardens drop the book half the time.

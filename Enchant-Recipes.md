@@ -1,22 +1,12 @@
 # Enchant Recipes
 
-Every recipe is the same shape.
+Every book uses the same grid: lapis in every slot except the center and the top middle. The center is a book and quill. The top middle is the item below. The result is a level I book.
 
-```
-L I L
-L Q L
-L L L
-```
+A bottle of enchanting is a glass bottle surrounded by eight lapis.
 
-`L` is lapis lazuli. `Q` is a book and quill in the center. `I` is one item that names the enchantment. The result is a level I enchanted book. If the enchantment has levels, this recipe makes level I only. Combine two copies in an anvil to go up.
+## Books
 
-The recipes share the recipe-book group `dandelion_enchant`. Each one unlocks when you have its special ingredient.
-
-A bottle of enchanting is separate: a glass bottle in the center of eight lapis, one bottle out. It unlocks when you have a glass bottle. It is not part of the book grid.
-
-## Level I books
-
-| Enchantment | Center-top item |
+| Enchantment | Top item |
 | --- | --- |
 | Sharpness | Amethyst shard |
 | Smite | Rotten flesh |
@@ -55,11 +45,9 @@ A bottle of enchanting is separate: a glass bottle in the center of eight lapis,
 | Breach | Echo shard |
 | Lunge | Breeze rod |
 
-## Treasure books
+## Treasure
 
-Same grid. The top item is harder, and it stays on the theme of the enchantment.
-
-| Enchantment | Center-top item |
+| Enchantment | Top item |
 | --- | --- |
 | Frost Walker | Blue ice |
 | Soul Speed | Wither skeleton skull |
@@ -69,4 +57,4 @@ Same grid. The top item is harder, and it stays on the theme of the enchantment.
 | Curse of Vanishing | Eye of Ender |
 | Mending | Nether star |
 
-`dandelion:unbreakable` has no recipe.
+Unbreakable has no recipe.

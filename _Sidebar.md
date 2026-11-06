@@ -2,8 +2,6 @@
 
 [Home](Home)
 
-**Playing**
-
 [Hearts and Death](Hearts-and-Death)
 [Difficulty](Difficulty)
 [Enchanting](Enchanting)
@@ -18,7 +16,3 @@
 [Bone Meal](Bone-Meal)
 [Crafting](Crafting)
 [Advancements](Advancements)
-
-**Reference**
-
-[Known Limits](Known-Limits)

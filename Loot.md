@@ -1,52 +1,24 @@
 # Loot
 
-`/reload` fills **newly generated** containers and structure rooms. Chests and mansions that are already in the world keep what they generated with.
+Existing chests and mansions keep what they generated with.
 
-## Level I books
+## Books
 
-Many structure books that used to roll a random level now roll a **level I** book from the non-treasure pool, and those entries are more common than before. Rough weights:
+Many structure chests give more level I non-treasure books. Jungle temples and stronghold libraries still have a high-level book as well. Fishing treasure can still be high level. Enchanted gear in loot is unchanged, so it can still have Mending.
 
-| Chest | Level I book weight |
+| Source | Mending |
 | --- | --- |
-| Mineshaft | 15 |
-| Ancient city | 8 |
-| Desert pyramid | 30 |
-| Pillager outpost | 2 |
-| Dungeon | 15 |
-| Large underwater ruin | 8 |
-| Woodland mansion | 15 |
+| Ancient city | 1 in 80, the same as the silence trim |
+| Woodland mansion attic | One of the two chests in the secret room with no door always has a Mending book, plus normal mansion loot. A mansion can generate without that room. |
+| Other mansion chests | No extra Mending |
+| Trial chambers | Mending is back on the rare list |
 
-Jungle temples, and stronghold corridors, crossings, and libraries, keep a level-30 book on the non-treasure pool and also have a level I entry.
+Binding Curse, Vanishing Curse, and Frost Walker books are a bit rarer. Soul Speed, Wind Burst, and Swift Sneak are at their old rates.
 
-Fishing treasure can still be a high-level book. Enchanted **gear** in loot (end cities, ruined portals, bastion armor, trial chambers, and the rest of the `#minecraft:on_random_loot` gear) was left at its old roll, so those items can still arrive with Mending or a high level.
+## Other
 
-## Mending
-
-| Source | Rate |
+| Source | Drop |
 | --- | --- |
-| Ancient city | 1 in 80, the same pool and weight as the silence armor trim. |
-| Woodland mansion attic | One of the two chests in the `1x2` secret room with no door always includes a Mending book, plus the normal mansion loot. The other attic chest is normal mansion loot. A mansion can generate without that room. |
-| Other mansion chests | No extra Mending roll. |
-| Trial chambers, rare | Mending is in the rare book list again, with Riptide, Loyalty, Channeling, and Impaling. |
-
-## Other treasure books
-
-Binding Curse, Vanishing Curse, and Frost Walker are a bit rarer, about three quarters of their old rate, as a separate pool on the structure chests that used to roll them.
-
-Left at the old rate:
-
-- Soul Speed books from bastions and piglins, and Soul Speed boots
-- Wind Burst in trial chambers
-- Swift Sneak still rolls in ancient cities, with a 75% chance the entry is kept
-
-Trial rare and ominous rare lists keep their named books. Ominous rare still includes Wind Burst I. Those named lists were not flattened into random level I books.
-
-## Other drops
-
-| Source | Change |
-| --- | --- |
-| Warden | The sculk catalyst, plus a 50% chance of an Unbreakable book. No Looting bonus. |
-| Spawner | Breaking a spawner drops 4 bottles of enchanting. Picking one up is the Lost Treasure advancement. |
-| Horse armor | 10% Depth Strider or Frost Walker. See [Animal Armor](Animal-Armor). |
-
-Archaeology, nether fortress chests, buried treasure, igloos, village chests, shipwreck map chests, and librarian hero gifts do not add enchanted books. Bookshelves still drop plain books.
+| Warden | A sculk catalyst, and a 50% chance of an Unbreakable book |
+| Spawner | 4 bottles of enchanting |
+| Horse armor | 10% Depth Strider or Frost Walker |
