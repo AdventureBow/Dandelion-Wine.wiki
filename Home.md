@@ -1,6 +1,6 @@
 # Dandelion Flavored
 
-A Minecraft 26.2 data pack. Keep inventory is on. Hearts, enchantments, trims, mob armor, food, and trades differ from vanilla.
+A Minecraft 26.2 data pack. Keep inventory is on.
 
 | Page | Subject |
 | --- | --- |

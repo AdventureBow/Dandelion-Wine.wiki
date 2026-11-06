@@ -30,7 +30,7 @@ An overworld death sets a safe respawn 100–250 blocks from where you died.
 - A respawn point within 300 blocks is kept.
 - A farther overworld respawn is used for that death, then the old point is put back. The restored point stays until you sleep, even if the bed is broken.
 - With no respawn point, the new spot stays until you sleep.
-- Nether and End deaths, and a respawn point in those dimensions, use the vanilla respawn.
-- If you respawn before a spot is ready, you go to the vanilla bed or world spawn.
+- Nether and End deaths, and a respawn point in those dimensions, use the bed or world spawn.
+- If you respawn before a spot is ready, you go to the bed or world spawn.
 
 Hard leaves instant respawn off. Hardcore turns it on only while a death still leaves hearts.

@@ -14,6 +14,6 @@ These foods carry an effect. A plain stack and a stamped stack do not combine. C
 
 Crafted sugar, glistering melon, golden carrot, dried kelp, and cooked rabbit already have the effect. A honey bottle makes 3 sugar. Cactus and nether wart gain it when picked up.
 
-Heart food is on [Hearts and Death](Hearts-and-Death). There is no Enchanted Apple recipe.
+Heart food is on [Hearts and Death](Hearts-and-Death).
 
-An enchanted golden apple can also be crafted from a golden apple surrounded by eight bottles of enchanting. The gold-block recipe remains.
+An enchanted golden apple is a golden apple surrounded by eight bottles of enchanting.

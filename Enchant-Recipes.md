@@ -56,5 +56,3 @@ A bottle of enchanting is a glass bottle surrounded by eight lapis.
 | Curse of Binding | Lodestone |
 | Curse of Vanishing | Eye of Ender |
 | Mending | Nether star |
-
-Unbreakable has no recipe.

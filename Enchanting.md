@@ -34,4 +34,4 @@ Mending repairs from experience. An equipped piece also regains about 1 durabili
 
 ## Unbreakable
 
-Unbreakable stops durability loss on any durable item. It has no recipe. Wardens drop the book half the time.
+Unbreakable stops durability loss on any durable item. Wardens drop the book half the time.

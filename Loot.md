@@ -4,7 +4,7 @@ Existing chests and mansions keep what they generated with.
 
 ## Books
 
-Many structure chests give more level I non-treasure books. Jungle temples and stronghold libraries still have a high-level book as well. Fishing treasure can still be high level. Enchanted gear in loot is unchanged, so it can still have Mending.
+Many structure chests give level I non-treasure books. Jungle temples and stronghold libraries also have a high-level book. Fishing treasure can be high level. Enchanted gear can have Mending.
 
 | Source | Mending |
 | --- | --- |

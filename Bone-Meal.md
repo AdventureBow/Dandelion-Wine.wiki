@@ -1,6 +1,6 @@
 # Bone Meal
 
-Vanilla bone meal targets still grow as vanilla. Other plants grow one step. A miss spends nothing. Holding use grows about one step every 4 ticks. Creative does not spend bone meal.
+Wheat and the other usual crops grow one use at a time, as they always have. The plants below grow one step per use. A miss spends nothing. Holding use grows about one step every 4 ticks. Creative spends nothing.
 
 | Plant | One use |
 | --- | --- |
@@ -11,5 +11,3 @@ Vanilla bone meal targets still grow as vanilla. Other plants grow one step. A m
 | Lily pad | Up to 3, on still water |
 | Small flowers | One copy nearby. Wither roses are skipped. |
 | Ripe melon or pumpkin stem | One fruit |
-
-Mycelium does not grow mushrooms. Dead bushes, coral, and dispensers are unchanged.

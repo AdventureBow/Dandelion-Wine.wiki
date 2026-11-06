@@ -8,7 +8,7 @@ A banner plus a dye of another color becomes that color. Patterns stay.
 
 ## Armor stands
 
-The vanilla recipe places a stand with arms.
+The armor stand recipe places a stand with arms.
 
 ## Eyes and spawners
 
@@ -21,7 +21,7 @@ A broken spawner drops 4 bottles of enchanting.
 | Input | Result |
 | --- | --- |
 | Raw iron, raw gold, or raw copper | 3 nuggets |
-| Blast furnace | Copper ingots and stone, vanilla shape |
+| Blast furnace | Copper ingots and stone |
 | Glass ingredients, in a blast furnace | Glass |
 | Stone, in a blast furnace | Smooth stone |
 | Cobblestone, in a blast furnace | Stone |
