@@ -10,4 +10,4 @@ In water, horses and wolves swim faster: about one third more per level. A nauti
 
 ## Frost Walker
 
-Freezes water one block below the mount when it moves. Level I reaches 3 blocks out. Level II reaches 4. Horses and wolves must be on the ground. A nautilus can also freeze with solid ground just underneath. Standing still lets the ice melt.
+Freezes open water around the mount while it is on the ground. Level I reaches 3 blocks out. Level II reaches 4. Horses and wolves must be on the ground. A nautilus can also freeze with solid ground just underneath. The ice stays in place.
