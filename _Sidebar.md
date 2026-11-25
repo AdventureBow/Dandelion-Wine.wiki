@@ -8,6 +8,7 @@
 [Enchant Recipes](Enchant-Recipes)
 [Crafted Gear](Crafted-Gear)
 [Animal Armor](Animal-Armor)
+[Incompatibilities](Incompatibilities)
 [Villagers](Villagers)
 [Loot](Loot)
 [Mobs](Mobs)

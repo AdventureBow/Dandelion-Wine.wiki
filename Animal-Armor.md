@@ -15,3 +15,5 @@ On soul sand and soul soil, the mount moves faster. Each level is a little faste
 ## Frost Walker
 
 Freezes open water around the mount while it is on the ground. Level I reaches 3 blocks out. Level II reaches 4. Horses and wolves must be on the ground. A nautilus can also freeze with solid ground just underneath. Standing still lets the ice melt.
+
+The Sounds mod's Frost Walker sound crashes the game while a mount is freezing water. [Turn it off](Incompatibilities).

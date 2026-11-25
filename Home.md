@@ -10,6 +10,7 @@ A Minecraft 26.2 data pack. Keep inventory is on.
 | [Enchant Recipes](Enchant-Recipes) | Level I book recipes |
 | [Crafted Gear](Crafted-Gear) | Iron and gold crafting enchants |
 | [Animal Armor](Animal-Armor) | Depth Strider, Frost Walker, and Soul Speed on mounts |
+| [Incompatibilities](Incompatibilities) | Sounds mod Frost Walker crash |
 | [Villagers](Villagers) | Librarians and cartographers |
 | [Loot](Loot) | Structure books and other drops |
 | [Mobs](Mobs) | Zombies, bosses, shulkers, netherite, arrows |
