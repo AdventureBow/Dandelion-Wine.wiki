@@ -1,4 +1,4 @@
-# Dandelion Flavored
+# Dandelion Wine
 
 A Minecraft 26.2 data pack. Keep inventory is on.
 

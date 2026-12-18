@@ -1,4 +1,4 @@
-**Dandelion Flavored**
+**Dandelion Wine**
 
 [Home](Home)
 

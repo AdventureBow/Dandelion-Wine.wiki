@@ -1,6 +1,6 @@
 # Advancements
 
-The tab root is Dandelion Flavored. "Summer 1928 began."
+The tab root is Dandelion Wine. "Summer 1928 began."
 
 | Advancement | Requirement |
 | --- | --- |
